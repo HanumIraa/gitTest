@@ -1,0 +1,6 @@
+1. tambah file : git init (buat di cmd)
+2. buka visual code agar lebih jelas (code.)
+3. akan terbuka menjadi master local
+4. buka terminal di vs code : git status = untuk cek status
+	git add . = untuk menambahkan semua file di folder (tidak usah satu satu menambahkannya)
+	git commit -m 'catatan informasi'= 
