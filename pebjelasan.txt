@@ -3,4 +3,14 @@
 3. akan terbuka menjadi master local
 4. buka terminal di vs code : git status = untuk cek status
 	git add . = untuk menambahkan semua file di folder (tidak usah satu satu menambahkannya)
-	git commit -m 'catatan informasi'= 
+	git commit -m 'catatan informasi bebas'= 	
+	git config --global user.email "you@example.com"
+  	git config --global user.name "Your Name"
+5. setelah di ubah codingannya maka akan muncul modifikasi di mana = get status
+6. git commit -am 'catatan informasi bebas'
+7. git log --all --decorate --oneline --graph = untuk melihat histori perubahan
+8. kita mau ubah tapi tidak mau commit di master, tapi ada copy an di local (buat percabangan hingga cocok) = 
+	git branch adduser
+9. git branch = untuk cek . * itu artinya aktif 
+10. untuk pindah user = git checkout adduser
+11. git merge adduser = kalau mau marge / menggabungkan data
